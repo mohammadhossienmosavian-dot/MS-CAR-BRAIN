@@ -1,0 +1,40 @@
+﻿# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Runtime data
+brain_memory.json
+decision_history.json
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+credentials*
+secrets*
+
+# Backups
+*backup*
+*.bak
+
+# System
+.DS_Store
+Thumbs.db
+
+# Private runtime data
+brain_memory.json
+decision_history.json
+
+# Backups and temporary files
+*_backup_*
+*_backup.*
+*backup*.txt
+__pycache__/
+*.pyc
+.venv/
+.env
+bonevision/
